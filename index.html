@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Ladakh – Discover the Land of High Passes. Plan your adventure through Pangong Lake, Nubra Valley, Khardung La and more. Experience culture, spirituality and breathtaking landscapes.">
+    <meta name="keywords"
+        content="Ladakh, travel, tourism, adventure, trekking, Pangong Lake, Nubra Valley, Khardung La, Himalayas">
+    <title>Explore Ladakh – The Land of High Passes</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===================== LOADING SCREEN ===================== -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Explore Ladakh</p>
+        </div>
+    </div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav id="navbar" class="navbar">
+        <a href="#" class="nav-logo">
+            <span class="logo-icon">⛰</span> Explore<span class="logo-highlight">Ladakh</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#destinations" class="nav-link">Destinations</a></li>
+            <li><a href="#adventures" class="nav-link">Adventures</a></li>
+            <li><a href="#culture" class="nav-link">Culture</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link nav-cta">Plan Trip</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero">
+        <div class="hero-parallax" id="heroParallax">
+            <img src="https://images.unsplash.com/photo-1626015365107-30ea3ed5a065?w=1920&q=85" alt="Ladakh Mountains"
+                class="hero-bg-img">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-badge" data-animate="fade-down">WELCOME TO THE HIMALAYAS</p>
+            <h1 class="hero-title" data-animate="fade-up">
+                Explore <span class="title-highlight">Ladakh</span>
+                <br><span class="title-sub">The Land of High Passes</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                Adventure &bull; Culture &bull; Spirituality
+            </p>
+            <a href="#destinations" class="hero-btn" data-animate="fade-up" data-delay="400" id="exploreBtn">
+                <span>Explore Now</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 17l9.2-9.2M17 17V7.8H7.8" />
+                </svg>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator" id="scrollIndicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">DISCOVER</span>
+                <h2 class="section-title">About <span class="highlight">Ladakh</span></h2>
+                <p class="section-desc">A mystical land where ancient monasteries cling to rugged cliffsides,
+                    crystal-clear lakes mirror infinite skies, and time-honored traditions thrive amidst the world's
+                    most dramatic landscapes.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-animate="fade-up" data-delay="0">
+                    <div class="about-card-icon">🏔️</div>
+                    <h3>Majestic Landscapes</h3>
+                    <p>From the world's highest motorable passes to pristine alpine lakes, Ladakh's terrain is a canvas
+                        of raw, untouched beauty that captivates every traveler.</p>
+                </div>
+                <div class="about-card" data-animate="fade-up" data-delay="100">
+                    <div class="about-card-icon">🛕</div>
+                    <h3>Ancient Monasteries</h3>
+                    <p>Home to centuries-old Buddhist monasteries like Hemis, Thiksey, and Diskit — places of profound
+                        peace, art, and spiritual wisdom perched on mountain ridges.</p>
+                </div>
+                <div class="about-card" data-animate="fade-up" data-delay="200">
+                    <div class="about-card-icon">🎭</div>
+                    <h3>Rich Culture</h3>
+                    <p>Experience vibrant festivals, traditional Ladakhi cuisine, and the warm hospitality of a people
+                        whose culture is a unique blend of Tibetan and Indian heritage.</p>
+                </div>
+                <div class="about-card" data-animate="fade-up" data-delay="300">
+                    <div class="about-card-icon">🧘</div>
+                    <h3>Spiritual Retreat</h3>
+                    <p>The silence of the Himalayas, the chanting of monks, and the fluttering of prayer flags create an
+                        atmosphere of deep meditation and inner peace.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== DESTINATIONS SECTION ===================== -->
+    <section id="destinations" class="destinations section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">EXPLORE</span>
+                <h2 class="section-title">Top <span class="highlight">Destinations</span></h2>
+                <p class="section-desc">Discover the crown jewels of Ladakh — from shimmering high-altitude lakes to
+                    legendary mountain passes.</p>
+            </div>
+            <div class="destinations-grid">
+
+                <article class="dest-card" data-animate="fade-up" data-delay="0">
+                    <div class="dest-card-img">
+                        <img src="https://images.unsplash.com/photo-1619837015706-51e608768e54?w=600&q=80"
+                            alt="Pangong Lake" loading="lazy">
+                        <div class="dest-card-overlay">
+                            <span class="dest-tag">Lake</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3>Pangong Lake</h3>
+                        <p>A 134-km long enchanting lake stretching from India to China, famous for its ever-changing
+                            blue hues. Located at 14,270 ft, it's a surreal experience.</p>
+                        <div class="dest-card-meta">
+                            <span>📍 4,350m altitude</span>
+                            <span>⭐ Must Visit</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-animate="fade-up" data-delay="100">
+                    <div class="dest-card-img">
+                        <img src="https://images.unsplash.com/photo-1610715546738-940d8e11b68f?w=600&q=80"
+                            alt="Nubra Valley" loading="lazy">
+                        <div class="dest-card-overlay">
+                            <span class="dest-tag">Valley</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3>Nubra Valley</h3>
+                        <p>Known as the "Valley of Flowers," Nubra features sand dunes, Bactrian camels, and the
+                            dramatic Shyok River cutting through towering mountains.</p>
+                        <div class="dest-card-meta">
+                            <span>📍 3,048m altitude</span>
+                            <span>⭐ Top Rated</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-animate="fade-up" data-delay="200">
+                    <div class="dest-card-img">
+                        <img src="https://images.unsplash.com/photo-1621996659490-3275b4d0d951?w=600&q=80"
+                            alt="Khardung La Pass" loading="lazy">
+                        <div class="dest-card-overlay">
+                            <span class="dest-tag">Pass</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3>Khardung La Pass</h3>
+                        <p>One of the highest motorable passes in the world at 17,982 ft. The gateway to Nubra Valley
+                            offers breathtaking views and a true test of adventure.</p>
+                        <div class="dest-card-meta">
+                            <span>📍 5,359m altitude</span>
+                            <span>⭐ Iconic</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-animate="fade-up" data-delay="300">
+                    <div class="dest-card-img">
+                        <img src="https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?w=600&q=80"
+                            alt="Tso Moriri" loading="lazy">
+                        <div class="dest-card-overlay">
+                            <span class="dest-tag">Lake</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3>Tso Moriri</h3>
+                        <p>A pristine high-altitude lake surrounded by snow-capped peaks and nomadic settlements. Less
+                            crowded than Pangong and equally magnificent.</p>
+                        <div class="dest-card-meta">
+                            <span>📍 4,522m altitude</span>
+                            <span>⭐ Hidden Gem</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-animate="fade-up" data-delay="400">
+                    <div class="dest-card-img">
+                        <img src="https://images.unsplash.com/photo-1589556763008-4b5191a582f0?w=600&q=80"
+                            alt="Leh Palace" loading="lazy">
+                        <div class="dest-card-overlay">
+                            <span class="dest-tag">Heritage</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3>Leh Palace</h3>
+                        <p>A 17th-century royal palace overlooking Leh town, built in the style of the Potala Palace in
+                            Lhasa. A stunning blend of Tibetan and Ladakhi architecture.</p>
+                        <div class="dest-card-meta">
+                            <span>📍 3,514m altitude</span>
+                            <span>⭐ Historical</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ADVENTURE ACTIVITIES ===================== -->
+    <section id="adventures" class="adventures section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">THRILL</span>
+                <h2 class="section-title">Adventure <span class="highlight">Activities</span></h2>
+                <p class="section-desc">Push your limits amidst the mighty Himalayas — from high-altitude treks to
+                    roaring river rapids.</p>
+            </div>
+            <div class="activities-grid">
+
+                <div class="activity-card" data-animate="fade-up" data-delay="0">
+                    <div class="activity-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M32 8L12 56h40L32 8z" />
+                            <path d="M32 8v48" />
+                            <path d="M22 36h20" />
+                            <circle cx="32" cy="12" r="2" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>Trekking</h3>
+                    <p>Conquer legendary trails like Markha Valley, Chadar Frozen River, and Stok Kangri — treks that
+                        redefine adventure.</p>
+                    <span class="activity-level">Difficulty: Moderate to Hard</span>
+                </div>
+
+                <div class="activity-card" data-animate="fade-up" data-delay="100">
+                    <div class="activity-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <circle cx="20" cy="44" r="10" />
+                            <circle cx="44" cy="44" r="10" />
+                            <path d="M30 44h4l8-20H30l-4 12" />
+                            <path d="M34 24l4-8 4 8" />
+                        </svg>
+                    </div>
+                    <h3>Bike Expeditions</h3>
+                    <p>Ride through the world's highest roads — Manali to Leh, Khardung La, and Chang La on thrilling
+                        motorcycle expeditions.</p>
+                    <span class="activity-level">Difficulty: Moderate</span>
+                </div>
+
+                <div class="activity-card" data-animate="fade-up" data-delay="200">
+                    <div class="activity-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M8 40c8-12 16 4 24-8s16 4 24-8" />
+                            <path d="M12 48c8-8 16 4 24-4s12 0 16-4" />
+                            <path d="M28 28l4-12 4 12" />
+                            <path d="M24 28h12" />
+                        </svg>
+                    </div>
+                    <h3>River Rafting</h3>
+                    <p>Brave the rapids of the Zanskar and Indus rivers — Grade III to V rafting through spectacular
+                        gorges and valleys.</p>
+                    <span class="activity-level">Difficulty: Moderate to Hard</span>
+                </div>
+
+                <div class="activity-card" data-animate="fade-up" data-delay="300">
+                    <div class="activity-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M16 52V28l16-16 16 16v24H16z" />
+                            <path d="M8 52h48" />
+                            <path d="M28 52V40h8v12" />
+                            <circle cx="32" cy="32" r="4" />
+                        </svg>
+                    </div>
+                    <h3>Camping</h3>
+                    <p>Spend nights under a million stars at Pangong, Tso Moriri, or Nubra Valley — where the Milky Way
+                        feels within reach.</p>
+                    <span class="activity-level">Difficulty: Easy</span>
+                </div>
+
+                <div class="activity-card" data-animate="fade-up" data-delay="400">
+                    <div class="activity-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <rect x="14" y="16" width="36" height="28" rx="3" />
+                            <circle cx="32" cy="30" r="8" />
+                            <circle cx="32" cy="30" r="3" />
+                            <circle cx="44" cy="22" r="2" fill="currentColor" />
+                            <path d="M20 48h24" />
+                            <path d="M24 48v4" />
+                            <path d="M40 48v4" />
+                        </svg>
+                    </div>
+                    <h3>Mountain Photography</h3>
+                    <p>Capture award-worthy shots — from milky-way skies to crystal lakes, Ladakh is a photographer's
+                        ultimate playground.</p>
+                    <span class="activity-level">Difficulty: Easy</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CULTURE SECTION ===================== -->
+    <section id="culture" class="culture section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">HERITAGE</span>
+                <h2 class="section-title">Ladakhi <span class="highlight">Culture</span></h2>
+                <p class="section-desc">Immerse yourself in a living heritage shaped by centuries of Buddhist tradition,
+                    vibrant festivals, and heartwarming hospitality.</p>
+            </div>
+            <div class="culture-grid">
+
+                <div class="culture-card" data-animate="fade-left" data-delay="0">
+                    <div class="culture-card-visual">
+                        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600&q=80"
+                            alt="Ladakhi Festival" loading="lazy">
+                    </div>
+                    <div class="culture-card-content">
+                        <span class="culture-tag">🎊 Festivals</span>
+                        <h3>Vibrant Celebrations</h3>
+                        <p>Experience the colorful Hemis Festival, Losar New Year, and Ladakh Festival — where masked
+                            dances, music, and ancient rituals bring monasteries to life in spectacular fashion.</p>
+                    </div>
+                </div>
+
+                <div class="culture-card reverse" data-animate="fade-right" data-delay="100">
+                    <div class="culture-card-visual">
+                        <img src="https://images.unsplash.com/photo-1583309219338-a582f1f9ca6b?w=600&q=80"
+                            alt="Buddhist Monastery" loading="lazy">
+                    </div>
+                    <div class="culture-card-content">
+                        <span class="culture-tag">🛕 Monasteries</span>
+                        <h3>Sacred Sanctuaries</h3>
+                        <p>Visit Hemis, Thiksey, Lamayuru, and Diskit — centuries-old monasteries that are architectural
+                            marvels and spiritual powerhouses, home to ancient Buddhist manuscripts and art.</p>
+                    </div>
+                </div>
+
+                <div class="culture-card" data-animate="fade-left" data-delay="200">
+                    <div class="culture-card-visual">
+                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=600&q=80"
+                            alt="Traditional Ladakhi Food" loading="lazy">
+                    </div>
+                    <div class="culture-card-content">
+                        <span class="culture-tag">🍜 Traditional Food</span>
+                        <h3>Flavors of the Himalayas</h3>
+                        <p>Savor authentic Ladakhi cuisine — steaming momos, hearty thukpa noodle soup, butter tea
+                            (gurgur chai), and skyu — recipes passed down through generations of mountain living.</p>
+                    </div>
+                </div>
+
+                <div class="culture-card reverse" data-animate="fade-right" data-delay="300">
+                    <div class="culture-card-visual">
+                        <img src="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=600&q=80"
+                            alt="Buddhist Prayer Flags" loading="lazy">
+                    </div>
+                    <div class="culture-card-content">
+                        <span class="culture-tag">☸ Buddhist Culture</span>
+                        <h3>Spiritual Legacy</h3>
+                        <p>Discover a world of prayer wheels, colorful prayer flags, meditation retreats, and the Way of
+                            the Buddha — where spiritual practice is woven into the fabric of daily life.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== IMAGE GALLERY ===================== -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">VISUALS</span>
+                <h2 class="section-title">Photo <span class="highlight">Gallery</span></h2>
+                <p class="section-desc">A curated glimpse into of the mesmerizing beauty of Ladakh.</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item tall" data-animate="fade-up" data-delay="0">
+                    <img src="https://images.unsplash.com/photo-1619837015706-51e608768e54?w=800&q=85"
+                        alt="Pangong Lake crystal waters" loading="lazy">
+                    <div class="gallery-overlay"><span>Pangong Lake</span></div>
+                </div>
+                <div class="gallery-item wide" data-animate="fade-up" data-delay="50">
+                    <img src="https://images.unsplash.com/photo-1610715546738-940d8e11b68f?w=800&q=85"
+                        alt="Nubra Valley sand dunes" loading="lazy">
+                    <div class="gallery-overlay"><span>Nubra Valley</span></div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="100">
+                    <img src="https://images.unsplash.com/photo-1621996659490-3275b4d0d951?w=800&q=85"
+                        alt="Khardung La mountain road" loading="lazy">
+                    <div class="gallery-overlay"><span>Khardung La</span></div>
+                </div>
+                <div class="gallery-item tall" data-animate="fade-up" data-delay="150">
+                    <img src="https://images.unsplash.com/photo-1589556763008-4b5191a582f0?w=800&q=85"
+                        alt="Leh Palace on hilltop" loading="lazy">
+                    <div class="gallery-overlay"><span>Leh Palace</span></div>
+                </div>
+                <div class="gallery-item wide" data-animate="fade-up" data-delay="200">
+                    <img src="https://images.unsplash.com/photo-1626015365107-30ea3ed5a065?w=800&q=85"
+                        alt="Ladakh mountain panorama" loading="lazy">
+                    <div class="gallery-overlay"><span>Mountain Panorama</span></div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="250">
+                    <img src="https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?w=800&q=85"
+                        alt="Tso Moriri serene lake" loading="lazy">
+                    <div class="gallery-overlay"><span>Tso Moriri</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- ===================== PLAN YOUR TRIP / CONTACT ===================== -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-animate="fade-right">
+                    <span class="section-tag">START PLANNING</span>
+                    <h2 class="section-title">Plan Your <span class="highlight">Trip</span></h2>
+                    <p>Ready to embark on the adventure of a lifetime? Fill out the form and our travel experts will
+                        craft the perfect Ladakh itinerary just for you.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Leh, Ladakh, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>hello@exploreladakh.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-animate="fade-left">
+                    <div class="form-group">
+                        <input type="text" id="formName" placeholder=" " required>
+                        <label for="formName">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" placeholder=" " required>
+                        <label for="formEmail">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" rows="5" placeholder=" " required></textarea>
+                        <label for="formMessage">Your Message</label>
+                    </div>
+                    <button type="submit" class="form-btn" id="submitBtn">
+                        <span>Start Your Journey</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">⛰ Explore<span>Ladakh</span></a>
+                    <p>Your gateway to the mesmerizing landscapes, ancient culture, and thrilling adventures of the Land
+                        of High Passes.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Ladakh</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#adventures">Adventures</a></li>
+                        <li><a href="#culture">Culture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#gallery">Photo Gallery</a></li>
+                        <li><a href="#contact">Plan Your Trip</a></li>
+                        <li><a href="#">Travel Guide</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with the latest travel stories and offers.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Your email" aria-label="Newsletter email">
+                        <button aria-label="Subscribe">→</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Explore Ladakh. All rights reserved.</p>
+                <p>Designed with ❤️ for adventurous souls</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
